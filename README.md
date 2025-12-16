@@ -1,16 +1,30 @@
-## Hi there 👋
+## 👋 Hi, I'm Princess Alcantara!
 
-<!--
-**Princess0402/Princess0402** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a **student and aspiring developer** with an interest in **web and mobile systems**.  
+I use **GitHub** to manage projects, practice coding, and learn new technologies.
 
-Here are some ideas to get you started:
+🌱 Currently learning **responsive websites** and **mobile-friendly systems**  
+💻 Working with **HTML, CSS, JavaScript**, and basic UI/UX design
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Skills & Tools
+- HTML, CSS, JavaScript
+- Git & GitHub
+- Mobile-Friendly UI/UX
+- Simple Web & Mobile Systems
+
+### 🎓 Education
+- 🏫 University of Abra
+- 📘 BSIT-2A
+
+### 📬 Contact & Info
+- 🌐 Facebook: [Princess Alcantara](https://facebook.com/yourprofile)
+- 📧 Email: princessalcantara446@gmail.com
+- 🎂 Age: 19
+- 📍 Location: Cabaroan, Dolores, Abra
+
+### 🎯 Goals
+- Build functional **web and mobile applications**
+- Learn modern frameworks
+- Improve coding skills through practice
+
+📫 **Open to learning, collaboration, and improvement!**
